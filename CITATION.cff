@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Sim-to-Real Reinforcement Learning for MuJoCo Hopper"
+type: software
+authors:
+  - family-names: "Vaezi"
+    given-names: "Ali"
+    orcid: "https://orcid.org/0009-0003-7400-8688"
+  - family-names: "Fayyaz"
+    given-names: "Joseph"
+  - family-names: "Hashemi"
+    given-names: "Parastoo"
+repository-code: "https://github.com/aliivaezii/sim2real"
+license: MIT
+keywords:
+  - reinforcement-learning
+  - sim-to-real
+  - domain-randomization
+  - mujoco
+  - ppo
+  - curriculum-learning
+  - robotics
+  - locomotion
